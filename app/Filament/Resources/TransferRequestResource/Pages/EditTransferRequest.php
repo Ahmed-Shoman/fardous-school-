@@ -1,0 +1,21 @@
+<?php
+
+namespace App\Filament\Resources\TransferRequestResource\Pages;
+
+use App\Filament\Resources\TransferRequestResource;
+use Filament\Actions;
+use Filament\Resources\Pages\EditRecord;
+
+class EditTransferRequest extends EditRecord
+{
+    protected static string $resource = TransferRequestResource::class;
+
+    protected static ?string $title = 'تعديل طلب النقل';
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\DeleteAction::make()->label('حذف'),
+        ];
+    }
+}

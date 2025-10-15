@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Filament\Resources\MealResource\Pages;
+
+use App\Filament\Resources\MealResource;
+use Filament\Actions;
+use Filament\Resources\Pages\ViewRecord;
+
+class ViewMeal extends ViewRecord
+{
+    protected static string $resource = MealResource::class;
+
+    protected static ?string $title = 'عرض الوجبة';
+
+    protected function getHeaderActions(): array
+    {
+        return [
+            Actions\EditAction::make()->label('تعديل'),
+            Actions\DeleteAction::make()->label('حذف'),
+        ];
+    }
+}
